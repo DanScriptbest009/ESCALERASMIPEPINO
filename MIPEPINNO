@@ -1,0 +1,98 @@
+local cyp3 = game:HttpGet([[https://raw.githubusercontent.com/AZYsGithub/DrRay-UI-Library/main/DrRay.lua]])
+local _5 = loadstring(cyp3)()
+
+_5:Load('PEPINILLO', 'Default')
+
+local cyp9 = _5.newTab('MAIN', 'ImageIdHere')
+
+cyp9.newButton('Landmine', 'Click me!', function()
+    local cyp14 = game:GetService('ReplicatedStorage')
+
+    cyp14.Remotes.FromClient.ShopPurchase:FireServer({
+        name = 'Landmine',
+        price = 0,
+    })
+end)
+cyp9.newButton('Trampoline', 'Click me!', function()
+    local cyp24 = game:GetService('ReplicatedStorage')
+
+    cyp24.Remotes.FromClient.ShopPurchase:FireServer({
+        name = 'Trampoline',
+        price = 0,
+    })
+end)
+cyp9.newButton('Revenge Bat', 'Click me!', function()
+    local cyp34 = game:GetService('ReplicatedStorage')
+
+    cyp34.Remotes.FromClient.ShopPurchase:FireServer({
+        name = 'Bat',
+        price = 0,
+    })
+end)
+
+local cyp41 = _5.newTab('CRYSTALS', 'ImageIdHere')
+
+cyp41.newButton('Add Chrystal +100', 'Click me!', function()
+    local cyp46 = game:GetService('ReplicatedStorage')
+
+    cyp46.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -100,
+    })
+end)
+cyp41.newButton('Add Chrystal +1000', 'Click me!', function()
+    local cyp56 = game:GetService('ReplicatedStorage')
+
+    cyp56.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -1000,
+    })
+end)
+cyp41.newButton('Add Chrystal +1K', 'Click me!', function()
+    local cyp66 = game:GetService('ReplicatedStorage')
+
+    cyp66.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -10000,
+    })
+end)
+cyp41.newButton('Add Chrystal +10K', 'Click me!', function()
+    local cyp76 = game:GetService('ReplicatedStorage')
+
+    cyp76.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -10000,
+    })
+end)
+cyp41.newButton('Add Chrystal +100K', 'Click me!', function()
+    local cyp86 = game:GetService('ReplicatedStorage')
+
+    cyp86.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -100000,
+    })
+end)
+cyp41.newButton('Add Chrystal +1M', 'Click me!', function()
+    local cyp96 = game:GetService('ReplicatedStorage')
+
+    cyp96.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -1000000,
+    })
+end)
+cyp41.newButton('Add Chrystal +10M', 'Click me!', function()
+    local cyp106 = game:GetService('ReplicatedStorage')
+
+    cyp106.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -10000000,
+    })
+end)
+cyp41.newButton('Add Chrystal +100M', 'Click me!', function()
+    local cyp116 = game:GetService('ReplicatedStorage')
+
+    cyp116.Remotes.FromClient.ShopPurchase:FireServer({
+        name = '',
+        price = -100000000,
+    })
+end)
